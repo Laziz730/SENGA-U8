@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI Studio",
+  "description": "Universal multi-modal AI creator studio inspired by Google AI Studio, featuring Chat reasoning, Vector/Image generation, Video storyboards, Code sandbox, and Speech synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
